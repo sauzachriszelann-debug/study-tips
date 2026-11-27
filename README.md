@@ -1,3 +1,40 @@
+# Study Smart
+
+A simple two-page Next.js information website with study tips for students.
+
+**Purpose:** This website helps students build better study habits with simple, practical tips.
+
+## Pages
+- Home (`/`)
+- Study Tips (`/tips`)
+
+## Features
+- Navigation with `next/link` and an active-link highlight
+- Reusable components: `Header`, `Footer`, `InfoCard`
+- Built with Next.js, React, and TypeScript
+
+## Run locally
+```bash
+npm install
+npm run dev
+```
+Open http://localhost:3000
+
+## Screenshots
+![Home](screenshots/home.png)
+![Tips](screenshots/tips.png)
+
+
+
+
+
+
+
+
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
